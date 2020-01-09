@@ -1,3 +1,9 @@
+# Setup SSH Server
+TODO
+
+# Setup SSH Client
+TODO
+
 # Setup SSH Passwordless Login
 To set up a passwordless SSH login in Linux all you need to do is to generate a public authentication key and append it to the remote hosts ~/.ssh/authorized_keys file.
 
