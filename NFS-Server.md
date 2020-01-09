@@ -62,3 +62,14 @@ The permissions “rw,sync,no_subtree_check” permissions defined in this file 
 * **rw**: read and write operations
 * **sync**: write any change to the disc before applying it
 * **no_subtree_check**: prevent subtree checking
+
+# Step 4: Export the shared directory
+After making all the above configurations in the host system, now is the time to export the shared directory through the following command as sudo:
+```
+$ sudo exportfs -a
+```
+
+Finally, in order to make all the configurations take effect, restart the NFS Kernel server as follows:
+```
+$sudo systemctl restart nfs-kernel-server
+```
