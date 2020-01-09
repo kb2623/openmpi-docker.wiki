@@ -1,5 +1,3 @@
-https://vitux.com/install-nfs-server-and-client-on-ubuntu/
-
 # Step 1: Install NFS Kernel Server
 Before installing the NFS Kernel server, we need to update our system’s repository index with that of the Internet through the following apt command as sudo:
 ```
